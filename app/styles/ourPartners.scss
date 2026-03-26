@@ -1,0 +1,184 @@
+.partners {
+    background: $white;
+    display: flex;
+    margin-top: -1px;
+        
+
+    .partners-slider+.partners-slider {
+        padding-top: 5.56rem;
+
+        @media #{$vpDesktop1680} {
+            padding-top: 5rem;
+        }
+
+        @media #{$vpTablet991} {
+            padding-top: 4.29rem;
+        }
+
+        @media #{$vpMobile600} {
+            padding-top: 2.86rem;
+        }
+    }
+
+    .partners-headingWrapper {
+        margin-bottom: 3.33rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-direction: row;
+
+        .partners-heading {
+            color: $BlackBrand;
+        }
+
+        .partners-subHeading {
+            color: $GreenBrand;
+            margin-inline-start: auto;
+        }
+    }
+
+    .slider__wrapper,
+    .slider__container,
+    .partners--slider,
+    .slider__container .partners--slider .swiper-wrapper {
+        -webkit-transition-timing-function: linear !important;
+        transition-timing-function: linear !important;
+    }
+
+    .partners-card {
+        width: 12.22222rem;
+        height: 11.11111rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        .partner-logo {
+            object-fit: contain;
+        }
+    }
+
+    .swiper-controls-wrapper {
+        position: relative;
+        margin-top: 3.39rem;
+
+        .swiper-pagination-progressbar,
+        .swiper-pagination-progressbar.swiper-pagination-horizontal,
+        .swiper-vertical>.swiper-pagination-progressbar.swiper-pagination-progressbar-opposite,
+        .swiper-pagination-progressbar.swiper-pagination-vertical.swiper-pagination-progressbar-opposite {
+            height: 3px;
+        }
+
+        .swiper-pagination-progressbar {
+            position: relative;
+
+
+            .swiper-pagination-progressbar-fill {
+                background: $BlackBrand;
+                [dir="rtl"] & {
+                    // right: auto;
+                    // left: 0;
+                    // width: 100%;
+                    // height: 100%;
+                    // transform: scale(0);
+                    transform-origin: right top;
+                  }
+            }
+        }
+    }
+
+    .swiper__controls {
+        gap: unset;
+    }
+
+    /* Progress Bar */
+    .progress.partners-progress-bar {
+        .swiper-scrollbar {
+            background: $lightGray;
+
+            .swiper-scrollbar-drag {
+                background: $BlackBrand;
+            }
+        }
+    }
+
+    /* Responsive */
+    @media #{$vpDesktop1680} {
+        .partners-headingWrapper {
+            margin-bottom: 3.75rem;
+        }
+
+        .swiper-controls-wrapper {
+            margin-top: 3.81rem;
+        }
+
+        .partners-card {
+            width: 13.75rem;
+            height: 12.5rem;
+        }
+    }
+
+    @media #{$vpDesktop1280} {
+
+        .partners-card {
+            width: 12.375rem;
+            height: 11.25rem;
+            aspect-ratio: 11/10;
+        }
+    }
+
+    @media #{$vpTablet991} {
+        .partners-headingWrapper {
+            margin-bottom: 2.86rem;
+        }
+
+        .swiper-controls-wrapper {
+            margin-top: 2.93rem;
+        }
+
+        .partners-card {
+            width: 14.14286rem;
+            height: 12.85714rem;
+            flex-shrink: 0;
+            aspect-ratio: 11/10;
+
+        }
+    }
+
+    @media #{$vpMobile600} {
+        .partners-headingWrapper {
+            margin-bottom: 1.43rem;
+        }
+
+        .swiper-controls-wrapper {
+            margin-top: 1.43rem;
+        }
+
+        .partners-card {
+            width: 7.71429rem;
+            height: 7rem;
+            flex-shrink: 0;
+            aspect-ratio: 54/49;
+        }
+
+        .swiper-controls-wrapper {
+            margin-top: 1.5rem;
+        }
+
+        .progress.partners-progress-bar .swiper-scrollbar.swiper-scrollbar-horizontal {
+            position: relative;
+            top: auto;
+            left: auto;
+            bottom: auto;
+        }
+
+        .progress.partners-progress-bar .swiper-scrollbar .swiper-scrollbar-drag {
+            top: 2px;
+        }
+
+        .swiper__controls .progress {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    }
+}

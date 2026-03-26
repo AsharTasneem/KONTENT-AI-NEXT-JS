@@ -1,0 +1,120 @@
+.useful-resources-sec {
+  background-color: $white;
+  padding-bottom: 10rem;
+  margin-top: -1px;
+
+  @media #{$vpDesktop1680} {
+    padding-bottom: 6.25rem;
+  }
+
+  @media #{$vpDesktop1280} {
+    padding-bottom: 8.75rem;
+  }
+
+  @media #{$vpTablet991} {
+    padding-bottom: 7.14rem;
+  }
+
+  @media #{$vpMobile600} {
+    padding-bottom: 4.29rem;
+  }
+
+  .fs-wrapper {
+    .title {
+      color: $BlackBrand;
+    }
+
+    .heading-box {
+      .sec-heading {
+        max-width: 547px;
+
+        @media #{$vpMobile767} {
+          padding-right: 20px;
+        }
+      }
+    }
+  }
+
+  .ur-content-wrapper {
+    gap: 2.22rem;
+    margin-inline: 0px;
+    margin-top: 5.56rem;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+
+    @media #{$vpDesktop1680} {
+      gap: 2.5rem;
+      margin-top: 5rem;
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    @media #{$vpTablet991} {
+      margin-top: 4.29rem;
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media #{$vpMobile767} {
+      gap: 2.14rem;
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media #{$vpMobile600} {
+      gap: 1.43rem;
+      grid-template-columns: repeat(1, 1fr);
+      margin-top: 2.86rem;
+    }
+
+    .urcw-item {
+      width: 100%;
+      position: relative;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 20px;
+
+      @media #{$vpMobile767} {
+        padding-bottom: 16px;
+      }
+
+      span {
+        color: $clr-black-400;
+        // overflow: hidden;
+        // text-overflow: ellipsis;
+        // display: -webkit-box;
+        // line-clamp: 2;
+        // -webkit-line-clamp: 2;
+        // -webkit-box-orient: vertical;
+      }
+
+      .urcwi-btn {
+        padding: 8px;
+
+        @media #{$vpDesktop1500} {
+          padding: 8px;
+        }
+
+        @media #{$vpTablet991} {
+          padding: 6px;
+        }
+      }
+
+      .line-dignal {
+        position: absolute;
+        bottom: 2px;
+        left: 0;
+
+        .lw-dignal-box {
+          background-color: $clr-black-400;
+        }
+
+        .line {
+          background-color: $clr-black-400;
+        }
+      }
+    }
+  }
+}
+
+[dir="rtl"] .urcwi-btn {
+  transform: rotate(180deg);
+}

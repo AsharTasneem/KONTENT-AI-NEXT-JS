@@ -1,0 +1,149 @@
+.faqs-sec {
+  background-color: $white;
+  margin-top: -1px;
+
+  .faqWrapper {
+    display: flex;
+    justify-content: space-between;
+    gap: 2.22rem;
+
+    @media #{$vpDesktop1680} {
+      gap: 2.53rem;
+    }
+
+    @media #{$vpDesktop1280} {
+      gap: 2.49rem;
+    }
+
+    @media #{$vpTablet991} {
+      gap: 4.29rem;
+      flex-direction: column;
+    }
+
+    @media #{$vpMobile600} {
+      gap: 2.86rem;
+    }
+
+    .faq-left-grid {
+      max-width: 40.244%;
+      flex: 0 0 40.244%;
+      display: flex;
+      justify-content: space-between;
+      flex-direction: column;
+
+      @media #{$vpTablet991} {
+        max-width: 100%;
+        flex: 0 0 100%;
+      }
+
+      .card_box {
+        @media #{$vpTablet991} {
+          display: none;
+        }
+      }
+
+      .sec-heading {
+        color: $BlackBrand;
+      }
+    }
+
+    .faq-right-grid {
+      .mobcard_box {
+        display: none;
+        padding-top: 4.29rem;
+
+        @media #{$vpTablet991} {
+          display: block;
+        }
+
+        @media #{$vpMobile600} {
+          padding-top: 2.857rem;
+        }
+      }
+
+      // .accordionInner {
+      //   max-width: 42rem;
+      //   @media #{$vpDesktop1680} {
+      //     max-width: 34.75rem;
+      //   }
+      //   @media #{$vpDesktop1280} {
+      //     max-width: 32.813rem;
+      //   }
+      //   @media #{$vpTablet991} {
+      //     max-width: 38.786rem;
+      //   }
+      //   @media #{$vpMobile600} {
+      //     max-width: 22.571rem;
+      //   }
+      // }
+    }
+
+    .faq-inner-content {
+      p+p {
+        margin-top: 1rem;
+      }
+
+      ol,
+      ul {
+        list-style-type: initial; // Reset list marker style to default
+        margin: initial; // Reset margin
+        padding: initial; // Reset padding
+        margin-top: 1.111rem;
+        padding-inline-start: 1.667rem;
+      }
+
+      li {
+        position: relative;
+
+        &::after {
+          position: absolute;
+          content: '';
+          left: -1.111rem;
+          top: 0.556rem;
+          width: 6px;
+          height: 6px;
+          background: black;
+          border-radius: 100%;
+          overflow: hidden;
+
+          [dir="rtl"] & {
+            right: -1.111rem;
+            top: 0.778rem;
+          }
+
+        }
+
+        &+li {
+          margin-top: 1rem;
+        }
+      }
+
+      b,
+      strong {
+        font-weight: bold;
+      }
+
+      u {
+        text-decoration: underline;
+      }
+
+      i {
+        font-style: italic;
+      }
+    }
+  }
+
+  .fs-btn {
+    margin-top: 60px;
+    justify-content: flex-end;
+
+    @media #{$vpTablet991} {
+      margin-top: 40px;
+      justify-content: flex-start;
+    }
+  }
+
+  .sec-heading {
+    // max-width: 547px;
+  }
+}

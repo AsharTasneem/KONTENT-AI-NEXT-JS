@@ -1,0 +1,288 @@
+// .hero {
+//   position: relative;
+//   height: 100dvh;
+//   width: 100%;
+//   overflow: hidden;
+//   display: flex;
+//   align-items: center;
+//   justify-content: center;
+//   color: $white;
+
+//     // Enable smooth brightness animation
+//   will-change: filter;
+//   filter: brightness(100%);
+//   transition: filter 0.3s ease-out;
+
+
+//   .video-subs {
+//     position: absolute;
+//     left: 0;
+//     top: 0;
+//     width: 100%;
+//     // height: 100%;
+//     height: 120%;
+
+//     video {
+//       object-fit: cover;
+//     }
+//   }
+
+//   .heroBg {
+//     position: absolute;
+//     inset: 0;
+//     overflow: hidden;
+//     will-change: transform;
+//     transform: translateZ(0);
+//     z-index: 1;
+
+//     .banner-img {
+//       object-fit: cover;
+//       object-position: center;
+//     }
+//   }
+
+//   .hero-Heading {
+//     color: $white;
+//     position: relative;
+//     will-change: transform;
+//     z-index: 3;
+//     display: flex;
+//     text-align: center;
+//     justify-content: center;
+//     width: 100%;
+//     height: 100%;
+//     padding-top: 24.5rem;
+//     padding-inline: 11.5rem;
+
+//     @media #{$vpDesktop1680} {
+//       padding-inline: 5rem;
+//       padding-top: 23.19rem;
+//     }
+
+//     @media #{$vpDesktop1280} {
+//       padding-inline: 10rem;
+//       padding-top: 20.87rem;
+//     }
+
+//     @media #{$vpTablet991} {
+//       padding-inline: 2.86rem;
+//       padding-top: 21.14rem;
+//     }
+
+//     @media #{$vpMobile600} {
+//       padding-inline: 1.43rem;
+//       padding-top: 15.79rem;
+//     }
+//   }
+
+//   .hero-subtitle {
+//     color: white;
+//     z-index: 3;
+//     position: absolute;
+//     left: 5.5rem;
+//     max-width: 34.3889rem;
+//     bottom: 4.94rem;
+
+//     @media #{$vpDesktop1680} {
+//       left: 5rem;
+//       max-width: 30.25rem;
+//       bottom: 3.63rem;
+//     }
+
+//     @media #{$vpDesktop1280} {
+//       max-width: 25.69rem;
+//       left: 3.76rem;
+//       bottom: 3.75rem;
+//     }
+
+//     @media #{$vpTablet991} {
+//       max-width: 29.36rem;
+//       bottom: 2.86rem;
+//       left: 2.86rem;
+//     }
+
+//     @media #{$vpMobile600} {
+//       max-width: 21.36rem;
+//       bottom: 4.29rem;
+//       left: 1.43rem;
+//     }
+//   }
+
+//   .overlay {
+//     position: absolute;
+//     inset: 0;
+//     background: linear-gradient(180deg, rgba(35, 31, 32, 0.00) 6.54%, #231F20 100%);
+//     will-change: transform;
+//     width: 100%;
+//     height: 40%;
+//     bottom: 0;
+//     left: 0;
+//     top: auto;
+//   }
+// }
+
+.hero {
+  position: relative;
+  height: 100dvh;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: $white;
+  min-height: 36.111rem;
+
+  @media #{$vpDesktop1680} {
+    min-height: 37.5rem;
+  }
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, rgba(35, 31, 32, 0.00) 6.54%, #231F20 100%);
+    z-index: 7;
+  }
+
+  .video-wrapper {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 120%; // Slightly bigger for parallax movement
+    will-change: transform;
+    z-index: 1;
+
+    .video-subs {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+
+      video {
+        object-fit: cover;
+      }
+    }
+  }
+
+  .heroBg {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    will-change: transform;
+    transform: translateZ(0);
+    z-index: 1;
+
+    .banner-img {
+      object-fit: cover;
+      object-position: center;
+    }
+  }
+
+  .hero-Heading {
+    z-index: 9;
+    position: relative;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    // padding-top: 24.5rem;
+    padding-top: 5.55556rem;
+    padding-inline: 11.5rem;
+    will-change: transform;
+    color: $white;
+
+    @media #{$vpDesktop1680} {
+      padding-inline: 5rem;
+      // padding-top: 23.19rem;
+      padding-top: 4.5rem;
+    }
+
+    @media #{$vpDesktop1280} {
+      padding-inline: 10rem;
+      // padding-top: 20.87rem;
+    }
+
+    @media #{$vpTablet991} {
+      padding-inline: 2.86rem;
+      // padding-top: 21.14rem;
+    }
+
+    @media #{$vpMobile600} {
+      padding-inline: 1.43rem;
+      // padding-top: 15.79rem;
+    }
+  }
+
+  .hero-subtitle {
+    z-index: 9;
+    color: white;
+    position: absolute;
+    left: 5.5rem;
+    max-width: 34.3889rem;
+    bottom: 4.94rem;
+
+    @media #{$vpDesktop1680} {
+      left: 5rem;
+      max-width: 30.25rem;
+      bottom: 3.63rem;
+    }
+
+    @media #{$vpDesktop1280} {
+      max-width: 25.69rem;
+      left: 3.76rem;
+      bottom: 3.75rem;
+    }
+
+    @media #{$vpTablet991} {
+      max-width: 29.36rem;
+      bottom: 2.86rem;
+      left: 2.86rem;
+    }
+
+    @media #{$vpMobile600} {
+      max-width: 21.36rem;
+      bottom: 4.29rem;
+      left: 1.43rem;
+    }
+
+    [dir="rtl"] & {
+      right: 5.5rem;
+      left: auto;
+
+      @media #{$vpDesktop1680} {
+        right: 5rem;
+      }
+
+      @media #{$vpDesktop1280} {
+        right: 3.76rem;
+      }
+
+      @media #{$vpTablet991} {
+        right: 2.86rem;
+      }
+
+      @media #{$vpMobile600} {
+        right: 1.43rem;
+      }
+    }
+  }
+
+  .overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(35, 31, 32, 0) 6.54%, #231F20 100%);
+    will-change: transform;
+    width: 100%;
+    height: 40%;
+    bottom: 0;
+    left: 0;
+    top: auto;
+    z-index: 8;
+  }
+}

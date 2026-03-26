@@ -1,0 +1,314 @@
+.cgsSection {
+    position: relative;
+    z-index: 1;
+    margin-top: -1px;
+    background: $BlackBrand;
+
+    .cgsTitle {
+        color: $GreenBrand;
+        margin-bottom: 5.56rem;
+
+        @media #{$vpDesktop1680} {
+            margin-bottom: 5rem;
+        }
+
+        @media #{$vpTablet991} {
+            margin-bottom: 4.286rem;
+        }
+
+        @media #{$vpMobile600} {
+            margin-bottom: 2.857rem;
+        }
+    }
+
+
+    .cgsSlider {
+
+
+        .cgsSlide {
+            height: auto;
+
+            @media #{$vpMobile1025} {
+                &.swiper-slide-active {
+                    .cgsCard {
+                        .cgsCardContent {
+                            // color: $white;
+
+                            &::after {
+                                background: $GreenBrand;
+                                opacity: 90%;
+                            }
+
+                            .cgsCardTitle {
+                                color: $white;
+                            }
+
+                            .cgsCardValues {
+                                color: $white;
+
+                                .currencyLogo {
+
+                                    img,
+                                    svg {
+                                        path {
+                                            fill: $white;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            .cgsCard {
+                cursor: pointer;
+                height: 100%;
+                position: relative;
+                clip-path: polygon(30px 0, 100% 0, 100% calc(100% - 40px), calc(100% - 30px) 100%, 0 100%, 0 40px);
+                // transition: all 0.35s ease;
+
+                @media #{$vpDesktop1680} {
+                    clip-path: polygon(20px 0, 100% 0, 100% calc(100% - 30px), calc(100% - 20px) 100%, 0 100%, 0 30px);
+                }
+
+                &::after {
+                    content: '';
+                    position: absolute;
+                    width: 2px;
+                    height: 2.5rem;
+                    top: -5px;
+                    left: 2.222rem;
+                    transform: rotate(37deg);
+                    background: $BlackBrand;
+                    z-index: 3;
+                    transition: all 0.35s ease;
+
+                    @media #{$vpDesktop1680} {
+                        left: 2rem;
+                        transform: rotate(33deg);
+                    }
+
+                    @media #{$vpTablet991} {
+                        width: 2px;
+                        height: 2.857rem;
+                        top: -4px;
+                        left: 2.5rem;
+                        transform: rotate(35deg);
+                    }
+                }
+
+                &::before {
+                    content: '';
+                    position: absolute;
+                    width: 2px;
+                    height: 2.5rem;
+                    top: -5px;
+                    left: 3.611rem;
+                    transform: rotate(37deg);
+                    background: $BlackBrand;
+                    z-index: 3;
+                    transition: all 0.35s ease;
+
+                    @media #{$vpDesktop1680} {
+                        left: 3.3rem;
+                        transform: rotate(33deg);
+                    }
+
+                    @media #{$vpTablet991} {
+                        width: 2px;
+                        height: 2.857rem;
+                        top: -4px;
+                        left: 4.286rem;
+                        transform: rotate(35deg);
+                    }
+                }
+
+                .cgsCardContent {
+                    position: relative;
+                    // color: $grayBrand;
+                    height: 100%;
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: flex-end;
+                    // transition: all 0.35s ease;
+                    padding: 2.222rem;
+                    min-height: 28.77778rem;
+
+                    @media #{$vpDesktop1680} {
+                        min-height: 23.625rem;
+                        padding: 1.87rem;
+                    }
+
+                    @media #{$vpDesktop1280} {
+                        min-height: 21.19175rem;
+                        padding: 1.25rem;
+                    }
+
+                    @media #{$vpTablet991} {
+                        min-height: 20.43736rem;
+                        padding: 1.43rem;
+                    }
+
+                    @media #{$vpMobile600} {
+                        min-height: 24rem;
+                        padding: 2.14rem;
+                    }
+
+                    &::after {
+                        transition: all 0.35s ease;
+                        z-index: 2;
+                        content: '';
+                        position: absolute;
+                        width: 100%;
+                        height: 100%;
+                        top: 0;
+                        left: 0;
+                        background: $black;
+                        opacity: 50%;
+                    }
+
+                    .cgsCardImg {
+                        z-index: 1;
+                        object-fit: cover;
+                    }
+
+                    .cgsCardTitle {
+                        transition: all 0.35s ease;
+                        z-index: 3;
+                        color: $grayBrand;
+                        padding-top: 1.25rem;
+                    }
+
+                    .cgsCardValues {
+                        z-index: 3;
+                        color: $grayBrand;
+                        display: flex;
+                        flex-direction: row;
+                        align-items: flex-end;
+                        align-items: baseline;
+                        transition: all 0.35s ease;
+                        padding-top: 3.33rem;
+
+                        @media #{$vpDesktop1680} {
+                            padding-top: 1.25rem;
+                        }
+
+
+
+                        @media #{$vpTablet991} {
+                            padding-top: 1.429rem;
+                        }
+
+                        @media #{$vpMobile600} {
+                            padding-top: 1.429rem;
+                        }
+
+                        .smallText {
+                            margin-inline-start: 0.75rem;
+                        }
+
+                        .mdText {
+                            [dir="rtl"] & {
+                                bottom: 0.3rem;
+                                position: relative;
+                            }
+                        }
+
+                        .currencyLogo {
+                            margin-inline-end: 0.56rem;
+                            // margin-right: 0.56rem;
+                            width: 2.88889rem;
+                            height: 3.16667rem;
+                            flex-shrink: 0;
+                            aspect-ratio: 52/57;
+                            transition: all 0.35s ease;
+
+                            @media #{$vpDesktop1680} {
+                                margin-inline-end: 0.63rem;
+                                // margin-right: 0.63rem;
+                                width: 2.5rem;
+                                height: 2.75rem;
+                                flex-shrink: 0;
+                                aspect-ratio: 10/11;
+                            }
+
+                            @media #{$vpDesktop1280} {
+                                width: 2rem;
+                                height: 2.25rem;
+                                flex-shrink: 0;
+                                aspect-ratio: 8/9;
+                            }
+
+                            @media #{$vpTablet991} {
+                                width: 2rem;
+                                height: 2.21429rem;
+                                flex-shrink: 0;
+                                aspect-ratio: 28/31;
+                            }
+
+                            @media #{$vpMobile600} {
+                                width: 2.438rem;
+                                height: 2.70893rem;
+                                flex-shrink: 0;
+                                aspect-ratio: 9/10;
+                            }
+
+                            img,
+                            svg {
+                                path {
+                                    transition: all 0.35s ease;
+                                    fill: $grayBrand;
+                                }
+                            }
+                        }
+                    }
+                }
+
+                @media #{$vpDesktop1025} {
+                    &:hover {
+                        .cgsCardContent {
+                            // color: $white;
+
+                            &::after {
+                                background: $GreenBrand;
+                                opacity: 90%;
+                            }
+
+                            .cgsCardTitle {
+                                color: $white;
+                            }
+
+                            .cgsCardValues {
+                                color: $white;
+
+                                .currencyLogo {
+
+                                    img,
+                                    svg {
+                                        path {
+                                            fill: $white;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+
+    .cgsCard::after,
+    .cgsCard::before,
+    .cgsCardContent,
+    .cgsCardContent::after,
+    .cgsCardTitle,
+    .cgsCardValues,
+    .currencyLogo path {
+        will-change: transform, opacity, background-color, color, fill;
+        transform: translateZ(0);
+    }
+
+}

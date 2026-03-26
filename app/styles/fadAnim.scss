@@ -1,0 +1,96 @@
+// Fadin Anim
+.fade-wrapper {
+  width: 100%;
+  height: 100%;
+  display: flex;
+
+  &.cs-bg {
+    font-size: 0;
+  }
+
+  &.anim-wh-fit {
+    width: auto;
+    height: fit-content !important;
+
+    @media #{$vpMobile600} {
+      width: 100%;
+    }
+  }
+
+  &.anim-wh-auto {
+    width: auto;
+    height: auto;
+  }
+
+  &.anim-wh-auto-timeline {
+    width: auto;
+    height: 100%;
+  }
+
+  .fade-container {
+    width: 100%;
+    height: 100%;
+    display: inline-block;
+  }
+
+  &.flex-container {
+    .fade-container {
+      display: flex;
+      align-items: flex-end;
+    }
+  }
+}
+
+.span-cs {
+  display: inline;
+}
+
+.div-cs {
+  display: block;
+}
+
+// .inline{
+//   display: inline;
+//   .fade-container {
+//   display: inline;
+
+//   }
+// }
+.lineup-container {
+  visibility: hidden;
+
+  // Show content only when JS has processed and is ready to animate
+  &.lineup-ready {
+    visibility: visible;
+  }
+
+  .line-wrapper {
+    overflow: hidden;
+  }
+
+  .line {
+    display: inline-block !important;
+    will-change: transform; // smoother animation
+  }
+
+  .display-1,
+  .display-2,
+  .display-3,
+  .heading1,
+  .heading2,
+  .heading3,
+  .heading4 {
+    padding-bottom: 0 !important;
+
+    .line-wrapper {
+      padding-bottom: 0.1em;
+      margin-top: -0.1em;
+
+      [dir="rtl"] & {
+        margin-top: 0;
+        padding-bottom: 0.36em !important;
+      }
+    }
+  }
+
+}

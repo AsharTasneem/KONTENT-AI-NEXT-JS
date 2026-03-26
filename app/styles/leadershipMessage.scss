@@ -1,0 +1,276 @@
+.leadership-card {
+  background: $BlackBrand;
+  color: $white;
+  position: relative;
+  z-index: 2;
+
+  .cardWrap {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: 6rem;
+    padding: 5.56rem 0;
+    border-bottom: 1px solid $grayBrand;
+    border-top: 1px solid $grayBrand;
+
+    @media #{$vpDesktop1680} {
+      padding: 5rem 0;
+      gap: 4.94rem;
+    }
+
+    @media #{$vpDesktop1280} {
+      padding: 4.99rem 0 5rem;
+      gap: 3.74rem;
+    }
+
+    @media #{$vpTablet991} {
+      gap: 2.14rem;
+    }
+
+    @media #{$vpTablet991} {
+      padding: 4.29rem 0;
+    }
+
+    @media #{$vpMobile600} {
+      flex-direction: column;
+      gap: 2.86rem;
+      padding: 2.86rem 0;
+    }
+
+    .leadership-card-left {
+      max-width: 23.229%;
+      flex: 0 0 23.229%;
+
+      @media #{$vpDesktop1680} {
+        max-width: 22.891%;
+        flex: 0 0 22.891%;
+      }
+
+      @media #{$vpDesktop1280} {
+        max-width: 22.42%;
+        flex: 0 0 22.42%;
+      }
+
+      @media #{$vpTablet991} {
+        max-width: 34.742%;
+        flex: 0 0 34.742%;
+      }
+
+      @media #{$vpMobile600} {
+        max-width: 100%;
+        flex: 0 0 100%;
+        display: flex;
+        gap: 1.5rem;
+      }
+
+      .MobqouteWrapOuter {
+        display: none;
+
+        @media #{$vpMobile600} {
+          display: block;
+          // gap: 0.71rem;
+        }
+
+        .MobqouteWrap {
+          display: none;
+
+          [dir="rtl"] & {
+            transform: scaleX(-1);
+
+          }
+
+          .btn-svg-box {
+            width: 2.25086rem;
+            height: 3.822rem;
+
+            svg {
+              width: 100%;
+              height: 100%;
+            }
+          }
+
+          @media #{$vpMobile600} {
+            display: flex;
+            gap: 0.71rem;
+          }
+        }
+      }
+
+      .leadership-card-image-wrapper {
+        position: relative;
+        width: 100%;
+        height: 22rem;
+        clip-path: polygon(40px 0, 100% 0, 100% calc(100% - 60px), calc(100% - 40px) 100%, 0 100%, 0 60px);
+
+        @media #{$vpDesktop1680} {
+          height: 18.125rem;
+          clip-path: polygon(30px 0, 100% 0, 100% calc(100% - 50px), calc(100% - 30px) 100%, 0 100%, 0 50px);
+        }
+
+        @media #{$vpDesktop1280} {
+          height: 16.25rem;
+        }
+
+        @media #{$vpTablet991} {
+          height: 17.07143rem;
+          clip-path: polygon(20px 0, 100% 0, 100% calc(100% - 40px), calc(100% - 20px) 100%, 0 100%, 0 40px);
+        }
+
+        @media #{$vpMobile600} {
+          height: 18.28571rem;
+          clip-path: polygon(20px 0, 100% 0, 100% calc(100% - 30px), calc(100% - 20px) 100%, 0 100%, 0 30px);
+        }
+
+        .leadership-card-image {
+          object-fit: cover;
+        }
+      }
+
+      .leadership-card-info {
+        margin-top: 2.222rem;
+
+        @media #{$vpDesktop1680} {
+          margin-top: 2.5rem;
+        }
+
+        @media #{$vpTablet991} {
+          margin-top: 2.14rem;
+        }
+
+        @media #{$vpMobile600} {
+          display: none;
+        }
+      }
+
+      .leadership-card-name {
+        color: $GreenBrand; // green
+        font-weight: 500;
+      }
+
+      .leadership-card-designation {
+        color: $white;
+      }
+    }
+
+    .leadership-card-right {
+      display: flex;
+      align-items: flex-start;
+      gap: 2.25rem;
+      width: 100%;
+
+      @media #{$vpDesktop1680} {
+        gap: 2.51rem;
+      }
+
+      @media #{$vpDesktop1280} {
+        gap: 2.5rem;
+      }
+
+      @media #{$vpTablet991} {
+        flex-direction: column;
+        gap: 4.29rem;
+      }
+
+      @media #{$vpMobile600} {
+        gap: 2.86rem;
+      }
+
+
+      .qouteWrapOuter {
+        display: flex;
+
+        @media #{$vpMobile600} {
+          display: none;
+        }
+
+        .qouteWrap {
+          display: flex;
+          gap: 1.41rem;
+
+          @media #{$vpDesktop1680} {
+            gap: 1.16rem;
+          }
+
+          @media #{$vpMobile600} {
+            display: none;
+          }
+
+          [dir="rtl"] & {
+            transform: scaleX(-1);
+
+          }
+
+          .btn-svg-box {
+            width: 4.44961rem;
+            height: 7.55556rem;
+
+            @media #{$vpDesktop1680} {
+              width: 3.66663rem;
+              height: 6.226rem;
+            }
+
+            @media #{$vpDesktop1280} {
+              width: 3.74531rem;
+              height: 6.37494rem;
+            }
+
+            @media #{$vpTablet991} {
+              width: 3.95214rem;
+              height: 6.727rem;
+            }
+
+            svg {
+              width: 100%;
+              height: 100%;
+            }
+          }
+        }
+      }
+
+      .leadership-card-title {
+        color: $GreenBrand;
+        margin-bottom: 2.22rem;
+
+        @media #{$vpDesktop1680} {
+          margin-bottom: 2.5rem;
+        }
+
+        @media #{$vpTablet991} {
+          margin-bottom: 1.43rem;
+        }
+      }
+
+      .leadership-card-highlight {
+        color: $white;
+        margin-bottom: 3.33rem;
+
+        @media #{$vpDesktop1680} {
+          margin-bottom: 3.75rem;
+        }
+
+        @media #{$vpTablet991} {
+          margin-bottom: 2.86rem;
+        }
+
+      }
+
+      .leadership-card-message {
+        color: $white;
+        font-weight: 300;
+      }
+
+      .Mobleadership-card-info {
+        display: none;
+
+        .leadership-card-name {
+          color: $GreenBrand;
+          line-height: 1.8;
+        }
+
+        @media #{$vpMobile600} {
+          display: block;
+        }
+      }
+    }
+  }
+}

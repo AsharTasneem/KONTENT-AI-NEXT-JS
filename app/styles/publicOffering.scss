@@ -1,0 +1,281 @@
+.pb-offering-sec {
+  background-color: $BlackBrand;
+
+  .secHeader {
+    .subTitle {
+      margin-bottom: 3.33rem;
+      color: $GreenBrand;
+
+      @media #{$vpDesktop1680} {
+        margin-bottom: 3.75rem;
+      }
+
+      @media #{$vpTablet991} {
+        margin-bottom: 2.857rem;
+      }
+    }
+
+    .contentBox {
+      display: flex;
+      justify-content: space-between;
+      gap: 2.61rem;
+
+      @media #{$vpDesktop1680} {
+        gap: 2.63rem;
+      }
+
+      @media #{$vpDesktop1280} {
+        gap: 2.5rem;
+      }
+
+      @media #{$vpTablet991} {
+        flex-direction: column;
+        gap: 2.86rem;
+      }
+
+      .titleBox {
+        max-width: 48.491%;
+        flex: 0 0 48.491%;
+        color: $white;
+
+        @media #{$vpDesktop1680} {
+          max-width: 48.3%;
+          flex: 0 0 48.3%;
+        }
+
+        @media #{$vpTablet991} {
+          max-width: 100%;
+          flex: 0 0 100%;
+        }
+      }
+
+      .dsecriptionBox {
+        // padding-top: 1rem;
+        color: $lightGray;
+
+        @media #{$vpDesktop1680} {
+          padding-top: 0;
+        }
+
+        .description {
+          // padding-bottom: 1rem;
+          color: $white;
+
+          // @media #{$vpTablet991} {
+          //     padding-bottom: 2rem;
+          // }
+
+          // @media #{$vpMobile600} {
+          //     padding-bottom: 1.5rem;
+          // }
+
+          // &:last-child {
+          //     padding-bottom: 0;
+          // }
+        }
+      }
+    }
+  }
+
+  .cardsWrapper {
+    display: flex;
+    gap: 2.25rem;
+    flex-wrap: wrap;
+    padding-top: 5.56rem;
+
+    @media #{$vpDesktop1680} {
+      padding-top: 5rem;
+      gap: 2.45rem;
+    }
+
+    @media #{$vpTablet991} {
+      padding-top: 4.29rem;
+      gap: 2.1rem;
+    }
+
+    @media #{$vpMobile600} {
+      padding-top: 2.857rem;
+      gap: 1.429rem;
+    }
+
+    .cardBox {
+      display: flex;
+      gap: 2.22rem;
+      padding: 2.22rem;
+      background-color: $grayBrand;
+      align-items: flex-end;
+      max-width: 48.781%;
+      flex: 0 0 48.781%;
+      transition: all 0.4s ease-in-out;
+      clip-path: polygon(30px 0, 100% 0, 100% calc(100% - 40px), calc(100% - 30px) 100%, 0 100%, 0 50px);
+
+      @media #{$vpDesktop1680} {
+        max-width: 48.437%;
+        flex: 0 0 48.437%;
+        padding: 1.88rem 1.94rem;
+        gap: 2.5rem;
+        clip-path: polygon(20px 0px, 100% 0px, 100% calc(100% - 30px), calc(100% - 20px) 100%, 0px 100%, 0px 30px);
+      }
+
+      @media #{$vpDesktop1280} {
+        padding: 1.25rem;
+        max-width: 48.27%;
+        flex: 0 0 48.27%;
+      }
+
+      @media #{$vpTablet991} {
+        max-width: 47.8%;
+        flex: 0 0 47.8%;
+        padding: 1.43rem;
+        flex-direction: column;
+        align-items: normal;
+        min-height: 29rem;
+        justify-content: space-between;
+      }
+
+      @media #{$vpMobile600} {
+        max-width: 100%;
+        flex: 0 0 100%;
+        padding: 2.14rem 2.14rem 2.32rem;
+        min-height: 34.67857rem;
+      }
+
+      .imgSec {
+        position: relative;
+        max-width: 11.83333rem;
+        height: 15.11111rem;
+        flex: 0 0 11.83333rem;
+        clip-path: polygon(20px 0, 100% 0, 100% 100%, 0 100%, 0 30px);
+
+        @media #{$vpDesktop1680} {
+          max-width: 9.3125rem;
+          height: 13.875rem;
+          flex: 0 0 9.3125rem;
+          clip-path: polygon(15px 0px, 100% 0px, 100% 100%, 0px 100%, 0px 20px);
+        }
+
+        @media #{$vpDesktop1280} {
+          max-width: 8.75rem;
+          height: 14.188rem;
+          flex: 0 0 8.75rem;
+        }
+
+        @media #{$vpTablet991} {
+          max-width: 20.64286rem;
+          height: 12.14286rem;
+          flex: none;
+        }
+
+        @media #{$vpMobile600} {
+          max-width: 20.71429rem;
+          height: 12.35714rem;
+        }
+
+        img {
+          filter: grayscale(100%);
+          object-fit: cover;
+        }
+      }
+
+      .card_content {
+        transition: all 0.4s ease-in-out;
+
+        .numerWrap {
+          transition: all 0.4s ease-in-out;
+          display: flex;
+          align-items: center;
+          direction: ltr;
+          width: fit-content;
+
+          .number {
+            transition: all 0.4s ease-in-out;
+            color: $BlackBrand;
+          }
+        }
+
+        .subTitle {
+          color: $BlackBrand;
+          transition: all 0.4s ease-in-out;
+          padding-bottom: 3.33rem;
+
+          @media #{$vpDesktop1680} {
+            padding-bottom: 1.25rem;
+          }
+
+          @media #{$vpTablet991} {
+            padding-bottom: 1.43rem;
+          }
+        }
+      }
+
+      @media #{$vpMobile1025} {
+        background-color: $GreenBrand;
+
+        .card_content {
+
+          .subTitle {
+            color: $white;
+          }
+
+          .number {
+            color: $white !important;
+          }
+        }
+      }
+
+
+      &:hover {
+        @media #{$vpDesktop1025} {
+          background-color: $GreenBrand;
+
+          // .imgSec {
+          //   &::before {
+          //     content: "";
+          //     position: absolute;
+          //     top: -2px;
+          //     left: -1px;
+          //     width: 1.39778rem;
+          //     height: 2.32222rem;
+          //     background: $GreenBrand;
+          //     clip-path: polygon(0 0, 100% 0, 0 100%);
+          //     z-index: 9;
+
+          //     @media #{$vpDesktop1280} {
+          //       width: 1.5rem;
+          //       height: 2rem;
+          //     }
+          //   }
+          // }
+
+          .card_content {
+
+            .subTitle {
+              color: $white;
+            }
+
+            .number {
+              color: $white;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .note {
+    color: $grayBrand;
+    margin-top: 5.56rem;
+
+    @media #{$vpDesktop1680} {
+      margin-top: 5rem;
+    }
+
+    @media #{$vpTablet991} {
+      margin-top: 4.29rem;
+    }
+
+    @media #{$vpMobile600} {
+      margin-top: 2.89rem;
+    }
+  }
+}

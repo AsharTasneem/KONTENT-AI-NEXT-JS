@@ -1,0 +1,113 @@
+.investmentSection {
+  z-index: 2;
+  background-color: $white;
+  clip-path: polygon(100px 0,
+      100% 0,
+      100% calc(100%),
+      calc(100%) 100%,
+      0 100%,
+      0 160px);
+
+  @media #{$vpTablet991} {
+    clip-path: polygon(34px 0,
+        100% 0,
+        100% calc(100%),
+        calc(100%) 100%,
+        0 100%,
+        0 60px);
+  }
+
+  @media #{$vpMobile600} {
+    clip-path: polygon(20px 0,
+        100% 0,
+        100% calc(100%),
+        calc(100%) 100%,
+        0 100%,
+        0 34px);
+  }
+
+  .titleWrap {
+    // border-bottom: 1px solid $lightGray;
+    padding-bottom: 5.56rem;
+
+    @media #{$vpDesktop1680} {
+      padding-bottom: 5rem;
+    }
+
+    @media #{$vpTablet991} {
+      padding-bottom: 4.29rem;
+    }
+
+    @media #{$vpMobile600} {
+      padding-bottom: 2.86rem;
+    }
+
+    .mainHeading {
+      max-width: 45%;
+      color: $BlackBrand;
+
+      @media #{$vpDesktop1280} {
+        max-width: 100%;
+      }
+    }
+  }
+
+  .investmentAccordion {
+    width: 100%;
+
+    .highlight-inner-content {
+      p+p {
+        margin-top: 1rem;
+      }
+
+      ol,
+      ul {
+        list-style-type: initial; // Reset list marker style to default
+        margin: initial; // Reset margin
+        padding: initial; // Reset padding
+        margin-top: 1.111rem;
+        padding-inline-start: 1.667rem;
+      }
+
+      li {
+        // list-style: initial;
+        position: relative;
+
+        &::after {
+          position: absolute;
+          content: '';
+          left: -1.111rem;
+          top: 0.556rem;
+          width: 6px;
+          height: 6px;
+          background: black;
+          border-radius: 100%;
+          overflow: hidden;
+
+          [dir="rtl"] & {
+            right: -1.111rem;
+            top: 0.778rem;
+          }
+
+        }
+
+        &+li {
+          margin-top: 1rem;
+        }
+      }
+
+      b,
+      strong {
+        font-weight: bold;
+      }
+
+      u {
+        text-decoration: underline;
+      }
+
+      i {
+        font-style: italic;
+      }
+    }
+  }
+}

@@ -1,0 +1,381 @@
+.strategySection {
+  position: relative;
+  z-index: 1;
+  margin-top: -1px;
+  background: $white;
+  clip-path: polygon(100px 0,
+      100% 0,
+      100% calc(100%),
+      calc(100%) 100%,
+      0 100%,
+      0 160px);
+
+  @media #{$vpTablet991} {
+    clip-path: polygon(34px 0,
+        100% 0,
+        100% calc(100%),
+        calc(100%) 100%,
+        0 100%,
+        0 60px);
+  }
+
+  @media #{$vpMobile600} {
+    clip-path: polygon(20px 0,
+        100% 0,
+        100% calc(100%),
+        calc(100%) 100%,
+        0 100%,
+        0 34px);
+  }
+
+  .secHeader {
+    margin-bottom: 5.56rem;
+
+    @media #{$vpDesktop1680} {
+      margin-bottom: 5rem;
+    }
+
+    @media #{$vpTablet991} {
+      margin-bottom: 4.29rem;
+    }
+
+    @media #{$vpMobile600} {
+      margin-bottom: 2.86rem;
+    }
+
+    .subTitle {
+      color: $GreenBrand;
+      margin-bottom: 3.33rem;
+
+      @media #{$vpDesktop1680} {
+        margin-bottom: 3.75rem;
+      }
+
+      @media #{$vpTablet991} {
+        margin-bottom: 2.86rem;
+      }
+    }
+
+    .contentBox {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10.39rem;
+
+      @media #{$vpDesktop1680} {
+        gap: 2.5rem;
+      }
+
+      @media #{$vpTablet991} {
+        gap: 2.143rem;
+      }
+
+      @media #{$vpMobile600} {
+        flex-direction: column;
+        gap: 2.86rem;
+      }
+
+      .titleBox {
+        max-width: 40.25%;
+        flex: 0 0 40.25%;
+        color: $BlackBrand;
+
+        @media #{$vpDesktop1680} {
+          max-width: 48.5%;
+          flex: 0 0 48.5%;
+        }
+
+        @media #{$vpTablet991} {
+          max-width: 47.84%;
+          flex: 0 0 47.84%;
+        }
+
+        @media #{$vpMobile600} {
+          max-width: 100%;
+          flex: 0 0 100%;
+        }
+      }
+
+      .dsecriptionBox {
+        // padding-top: 4.44rem;
+        // padding-bottom: 0.5rem;
+
+        @media #{$vpDesktop1680} {
+          padding-top: 0;
+        }
+
+        .description {
+          padding-bottom: 1rem;
+          color: $BlackBrand;
+
+          @media #{$vpTablet991} {
+            padding-bottom: 2rem;
+          }
+
+          @media #{$vpMobile600} {
+            padding-bottom: 1.5rem;
+          }
+
+          &:last-child {
+            padding-bottom: 0;
+          }
+        }
+      }
+    }
+  }
+
+  .strategySlider {
+    // @media #{$vpTablet991} {
+    //   overflow: hidden;
+    // }
+
+    // .swiper {
+    //   @media #{$vpTablet991} {
+    //     width: calc(100% + 25.6rem);
+    //   }
+
+    //   @media #{$vpMobile600} {
+    //     width: calc(100% + 27.6rem);
+    //   }
+    // }
+
+    // .timelineSliderArrows {
+    //     display: flex;
+    //     align-items: center;
+    //     gap: 1.5rem;
+
+    //     .slider-counter {
+    //         font-size: 16px;
+    //         font-weight: 500;
+    //         color: #222;
+    //         display: flex;
+    //         align-items: center;
+    //         gap: 0.25rem;
+    //         transition: color 0.3s ease;
+    //     }
+
+    //     .rotate-btn {
+    //         border: none;
+    //         background: transparent;
+    //         cursor: pointer;
+    //         transition: transform 0.3s ease, color 0.3s ease;
+
+    //         .btn-svg-box {
+    //             width: 20px;
+    //             height: 20px;
+    //             stroke: #222;
+    //             transition: stroke 0.3s ease;
+    //         }
+
+    //         &.disabled {
+    //             opacity: 0.3;
+    //             pointer-events: none;
+    //         }
+    //     }
+
+    //     @media #{$vpDesktop1025} {
+
+    //         // Hover effect (parent hover triggers all)
+    //         &:hover {
+    //             .slider-counter {
+    //                 color: #00945f; // green
+    //             }
+
+    //             .rotate-btn:last-child .btn-svg-box {
+    //                 stroke: #00945f; // right arrow becomes green
+    //             }
+    //         }
+    //     }
+    // }
+
+    .cgsSlide {
+      height: auto;
+
+      .cgsCard {
+        cursor: pointer;
+        height: 100%;
+        position: relative;
+        clip-path: polygon(30px 0,
+            100% 0,
+            100% calc(100% - 40px),
+            calc(100% - 30px) 100%,
+            0 100%,
+            0 40px);
+
+        @media #{$vpDesktop1680} {
+          clip-path: polygon(20px 0,
+              100% 0,
+              100% calc(100% - 30px),
+              calc(100% - 20px) 100%,
+              0 100%,
+              0 30px);
+        }
+
+        &::after {
+          content: "";
+          position: absolute;
+          width: 2px;
+          height: 2.5rem;
+          top: -5px;
+          left: 2.222rem;
+          transform: rotate(37deg);
+          background: $white;
+          z-index: 3;
+          transition: all 0.5s ease;
+
+          @media #{$vpDesktop1680} {
+            left: 2rem;
+            transform: rotate(33deg);
+          }
+
+          @media #{$vpTablet991} {
+            width: 2px;
+            height: 2.857rem;
+            top: -4px;
+            left: 2.5rem;
+            transform: rotate(35deg);
+          }
+        }
+
+        &::before {
+          content: "";
+          position: absolute;
+          width: 2px;
+          height: 2.5rem;
+          top: -5px;
+          left: 3.611rem;
+          transform: rotate(37deg);
+          background: $white;
+          z-index: 3;
+          transition: all 0.5s ease;
+
+          @media #{$vpDesktop1680} {
+            left: 3.3rem;
+            transform: rotate(33deg);
+          }
+
+          @media #{$vpTablet991} {
+            width: 2px;
+            height: 2.857rem;
+            top: -4px;
+            left: 4.286rem;
+            transform: rotate(35deg);
+          }
+        }
+
+        .cgsCardContent {
+          position: relative;
+          color: $white;
+          height: 100%;
+          display: flex;
+          flex-direction: column;
+          justify-content: flex-end;
+          transition: all 0.5s ease;
+          padding: 2.22rem;
+          min-height: 22.22222rem;
+
+          @media #{$vpDesktop1680} {
+            min-height: 18.125rem;
+            padding: 1.87rem;
+          }
+
+          @media #{$vpDesktop1280} {
+            min-height: 16.25rem;
+            padding: 1.25rem;
+          }
+
+          @media #{$vpTablet991} {
+            min-height: 23.4935rem;
+            padding: 1.42rem;
+          }
+
+          @media #{$vpMobile600} {
+            min-height: 25rem;
+            padding: 2.14rem;
+          }
+
+          &::after {
+            transition: all 0.5s ease;
+            z-index: 2;
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            background: transparent;
+            // opacity: 50%;
+          }
+
+          .cgsCardImg {
+            z-index: 1;
+            object-fit: cover;
+          }
+
+          .cgsCardTitle {
+            transition: all 0.5s ease;
+            z-index: 3;
+            color: $white;
+            padding-top: 1.25rem;
+            // display: -webkit-box;
+            // -webkit-line-clamp: 4;
+            // -webkit-box-orient: vertical;
+            // overflow: hidden;
+          }
+
+          .cgsCardValues {
+            z-index: 3;
+            color: $white;
+            transition: all 0.5s ease;
+            padding-top: 1.67rem;
+            // display: -webkit-box;
+            // -webkit-line-clamp: 5;
+            // -webkit-box-orient: vertical;
+            // overflow: hidden;
+
+            @media #{$vpDesktop1680} {
+              padding-top: 1.4rem;
+            }
+
+            @media #{$vpDesktop1280} {
+              padding-top: 1.25rem;
+            }
+
+            @media #{$vpTablet991} {
+              padding-top: 1.11rem;
+            }
+
+            [dir="rtl"] & {
+
+              p {
+                padding-bottom: 0.3em !important;
+              }
+            }
+
+          }
+        }
+
+        @media #{$vpDesktop1025} {
+          &:hover {
+            .cgsCardContent {
+              color: $white;
+
+              &::after {
+                background: $BlackBrand;
+              }
+
+              .cgsCardTitle {
+                color: $white;
+              }
+
+              .cgsCardValues {
+                color: $white;
+                opacity: 1;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

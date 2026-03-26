@@ -1,0 +1,471 @@
+.advisorsSection {
+  background-color: $white;
+  color: $BlackBrand;
+  margin-top: -1px;
+
+  .advisorsHeading {
+    color: $BlackBrand;
+    margin-bottom: 3.33rem;
+
+    @media #{$vpDesktop1680} {
+      margin-bottom: 3.75rem;
+    }
+
+    @media #{$vpTablet991} {
+      margin-bottom: 2.86rem;
+    }
+
+    @media #{$vpMobile600} {
+      margin-bottom: 1.43rem;
+    }
+  }
+
+  .advisorsGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); // 2 columns on desktop
+    gap: 2.222rem;
+
+    margin-bottom: 5.333rem;
+
+    @media #{$vpDesktop1680} {
+      margin-bottom: 5rem;
+      gap: 2.5rem;
+    }
+
+    @media #{$vpTablet991} {
+      margin-bottom: 4.29rem;
+      gap: 2.14rem;
+    }
+
+    @media #{$vpMobile600} {
+      gap: 1.43rem;
+    }
+
+    .advisorsCard {
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+
+      // If only one advisor → full width
+      &.full {
+        grid-column: 1 / -1;
+      }
+    }
+
+    @media #{$vpMobile600} {
+      grid-template-columns: 1fr;
+    }
+  }
+
+
+  .advisorsDescription {
+    color: $BlackBrand;
+    margin-bottom: 5.56rem;
+    max-width: 100%;
+
+    @media #{$vpDesktop1680} {
+      margin-bottom: 5rem;
+    }
+
+    @media #{$vpTablet991} {
+      margin-bottom: 4.29rem;
+    }
+
+    @media #{$vpMobile600} {
+      margin-bottom: 2.14rem;
+    }
+  }
+
+  .advisorsContent {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-top: 1px solid $lightGray;
+    border-bottom: 1px solid $lightGray;
+    row-gap: 2.222rem;
+    padding-block: 1.667rem;
+    // margin-bottom: 5.333rem;
+
+    @media #{$vpDesktop1680} {
+      gap: 1.25rem;
+      padding-block: 1.25rem;
+      // margin-bottom: 5rem;
+    }
+
+    @media #{$vpTablet991} {
+      gap: 1.43rem;
+      padding-block: 1.43rem;
+      // margin-bottom: 4.286rem;
+    }
+
+    @media #{$vpMobile600} {
+      // margin-bottom: 2.86rem;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .advisorsLogoWrapper {
+      position: relative;
+      width: 100%;
+      padding-top: 4.667rem;
+      flex-shrink: 0;
+
+      @media #{$vpDesktop1680} {
+        // width: 12.16881rem;
+        padding-top: 5.25rem;
+      }
+
+      @media #{$vpDesktop1280} {
+        padding-top: 5.25rem;
+      }
+
+      @media #{$vpTablet991} {
+        padding-top: 2.857rem;
+      }
+
+      @media #{$vpMobile600} {
+        padding-top: 4.357rem;
+      }
+
+      .advisorsLogo {
+        object-fit: contain;
+      }
+    }
+
+    .advisorsContentText {
+      @media #{$vpMobile600} {
+        margin-block: 0.71rem;
+      }
+
+      .advisorsText {
+        color: $BlackBrand;
+        text-align: center;
+        text-decoration: none;
+      }
+
+      .advisorsTextLink {
+        color: $BlackBrand;
+        text-align: center;
+        text-decoration: none;
+        position: relative;
+
+        &::after {
+          content: "";
+          position: absolute;
+          width: 0;
+          height: 1px;
+          background: $BlackBrand;
+          bottom: -1px;
+          left: 0;
+          transition: all ease 0.35s;
+
+          [dir="rtl"] & {
+            left: auto;
+            right: 0;
+          }
+        }
+
+        @media #{$vpDesktop1025} {
+          &:hover {
+            &::after {
+              width: 100%;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .advisorsSliderWrapper {
+    width: 100%;
+
+    // margin-top: 5.333rem;
+    @media #{$vpDesktop1680} {
+      // margin-top: 5rem;
+    }
+
+    @media #{$vpTablet991} {
+      // margin-top: 4.286rem;
+    }
+
+    @media #{$vpMobile600} {
+      // margin-top: 2.86rem;
+    }
+
+    .advisorsSliderHeading {
+      padding-bottom: 2.22rem;
+
+      @media #{$vpDesktop1680} {
+        padding-bottom: 2.5rem;
+      }
+
+      @media #{$vpTablet991} {
+        padding-bottom: 1.43rem;
+      }
+
+      @media #{$vpMobile600} {
+        padding-bottom: 0.71rem;
+      }
+    }
+
+    .advisorsSliderText {
+      padding-bottom: 5.56rem;
+
+      @media #{$vpDesktop1680} {
+        padding-bottom: 5rem;
+      }
+
+      @media #{$vpTablet991} {
+        padding-bottom: 4.29rem;
+      }
+
+      @media #{$vpMobile600} {
+        padding-bottom: 2.86rem;
+      }
+    }
+
+    .advisorsSlider {
+      position: relative;
+
+      .advisorsSlide {
+        display: flex;
+        flex-direction: column;
+        margin-inline-end: -1px;
+        margin-bottom: 1px;
+        // margin-bottom: 3.33rem;
+        // // border: 1px solid $lightGray;
+
+        // @media #{$vpDesktop1680} {
+        //   margin-bottom: 3.78rem;
+        // }
+
+        // @media #{$vpDesktop1280} {
+        //   margin-bottom: 3.75rem;
+        // }
+
+        // @media #{$vpTablet991} {
+        //   margin-bottom: 2.86rem;
+        // }
+        .advisorsSlideWrapper+.advisorsSlideWrapper {
+          margin-top: -1px;
+        }
+
+        .advisorsSlideWrapper {
+          position: relative;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          border: 1px solid $lightGray;
+          padding-block: 1.111rem;
+          row-gap: 1.111rem;
+
+          @media #{$vpDesktop1680} {
+            padding-block: 1.25rem;
+            // padding-inline: 2.3rem;
+            row-gap: 1.25rem;
+          }
+
+          @media #{$vpDesktop1280} {
+            padding-block: 1.25rem;
+            row-gap: 1.25rem;
+          }
+
+          @media #{$vpTablet991} {
+            padding-block: 1.429rem;
+            row-gap: 1.429rem;
+          }
+
+          .advisorLogo {
+            position: relative;
+            background-color: transparent;
+            overflow: hidden;
+            width: 100%;
+            padding-top: 4.667rem;
+
+            @media #{$vpDesktop1680} {
+              padding-top: 5.25rem;
+            }
+
+
+            @media #{$vpTablet991} {
+              padding-top: 2.9rem;
+            }
+
+            @media #{$vpMobile600} {
+              padding-top: 4.367rem;
+            }
+
+            .advisorLogoImg {
+              object-fit: contain;
+            }
+          }
+
+          .advisorLinks {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+
+            // @media #{$vpTablet991} {
+            // padding: 1.43rem;
+            // }
+
+
+            .title {
+              color: $BlackBrand;
+              display: block;
+              text-decoration: none;
+              display: block;
+            }
+
+            .links {
+              color: $BlackBrand;
+              display: block;
+              text-decoration: none;
+              display: block;
+              position: relative;
+
+              &::after {
+                content: "";
+                position: absolute;
+                width: 0;
+                height: 1px;
+                background: $BlackBrand;
+                bottom: -1px;
+                left: 0;
+                transition: all ease 0.35s;
+
+                [dir="rtl"] & {
+                  left: auto;
+                  right: 0;
+                }
+              }
+
+              @media #{$vpDesktop1025} {
+                &:hover {
+                  &::after {
+                    width: 100%;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+
+      .advisorsStaticGrid {
+        width: 32.611rem;
+
+        @media #{$vpDesktop1680} {
+          width: 27.5rem;
+        }
+
+        @media #{$vpDesktop1280} {
+          width: 24.875rem;
+        }
+
+        @media #{$vpTablet991} {
+          width: 27.286rem;
+        }
+
+        @media #{$vpMobile600} {
+          width: 100%;
+        }
+
+        .advisorsSlideWrapper {
+          position: relative;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          border: 1px solid $lightGray;
+          padding-block: 1.111rem;
+          row-gap: 1.111rem;
+
+          @media #{$vpDesktop1680} {
+            padding-block: 1.25rem;
+            // padding-inline: 2.3rem;
+            row-gap: 1.25rem;
+          }
+
+          @media #{$vpDesktop1280} {
+            padding-block: 1.25rem;
+            row-gap: 1.25rem;
+          }
+
+          @media #{$vpTablet991} {
+            padding-block: 1.429rem;
+            row-gap: 1.429rem;
+          }
+
+          .advisorLogo {
+            position: relative;
+            background-color: transparent;
+            overflow: hidden;
+            width: 100%;
+            padding-top: 4.667rem;
+
+            @media #{$vpDesktop1680} {
+              width: 12.9375rem;
+              padding-top: 5.25rem;
+            }
+
+            @media #{$vpDesktop1280} {}
+
+            @media #{$vpTablet991} {}
+
+            @media #{$vpMobile600} {}
+
+            .advisorLogoImg {
+              object-fit: contain;
+            }
+          }
+
+          .advisorLinks {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+
+            @media #{$vpDesktop1280} {}
+
+            @media #{$vpTablet991} {
+              padding: 1.43rem;
+            }
+
+            @media #{$vpMobile600} {}
+
+            .links {
+              color: $BlackBrand;
+              display: block;
+              text-decoration: none;
+              display: block;
+            }
+          }
+        }
+      }
+
+      .swiper-wrapper {
+        margin-inline-start: -1.333rem;
+
+        @media #{$vpDesktop1680} {
+          margin-inline-start: -1.813rem;
+        }
+
+        @media #{$vpDesktop1280} {
+          margin-inline-start: -1.1rem;
+        }
+
+        @media #{$vpTablet991} {
+          margin-inline-start: -2.714rem;
+        }
+
+        @media #{$vpMobile600} {
+          margin-inline-start: -1.357rem;
+        }
+      }
+    }
+  }
+}
