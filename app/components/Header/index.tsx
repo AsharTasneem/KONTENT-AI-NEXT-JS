@@ -25,7 +25,7 @@ type HeaderProps = {
       customUrlEnable: boolean;
     };
     socialLinks: { name: string; url: string; icon: string; isAnchorBlank: boolean }[];
-    copyRightText: PortableTextBlock;
+    copyRightText: PortableTextBlock | PortableTextBlock[];
     menuBg: string;
     languages: { code: string; title: string }[];
   };
@@ -337,7 +337,13 @@ const Header = ({ data, locale }: HeaderProps): JSX.Element => {
           {data?.copyRightText && (
             <span className="body4 disclaimer">
               <PortableText
-                value={data?.copyRightText || []}
+                value={
+                  Array.isArray(data?.copyRightText)
+                    ? data?.copyRightText
+                    : data?.copyRightText
+                      ? [data?.copyRightText]
+                      : []
+                }
                 components={components}
               />
             </span>

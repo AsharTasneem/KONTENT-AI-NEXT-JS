@@ -56,7 +56,7 @@ export default async function Page({
       }
 
       const type = comp?.system?.type;
-      let normalizedObj = { _type: type, ...elementsObj };
+      const normalizedObj = { _type: type, ...elementsObj };
 
       // Component-specific normalization to match what each component's JSX expects
       if (type === 'banner') {
