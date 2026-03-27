@@ -8,6 +8,7 @@ import { PortableText } from "@/app/lib/portableText";
 import LineUpAnim from "../LineUpAnim";
 
 const PublicOffering = ({ data }: any) => {
+  console.log("PublicOffering CMS Data:", JSON.stringify(data, null, 2));
   return (
     <section className="sec-top-padding pb-offering-sec" id={data?._type}>
       <div className="container">

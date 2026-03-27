@@ -223,6 +223,7 @@
         .footer_logo {
           width: 13.76083rem;
           height: 3.33333rem;
+          position: relative;
 
           @media #{$vpDesktop1680} {
             width: 14rem;
@@ -338,7 +339,8 @@
 
     .bottom_logo {
       width: 14.79828rem;
-      height: auto;
+      height: 3.33333rem;
+      position: relative;
 
       @media #{$vpDesktop1680} {
         width: 15.06169rem;

@@ -10,6 +10,7 @@ import SvgRenderer from "../SvgImage";
 import navIcon from "../../../public/svg/nav-link-icon.svg";
 import { useLenis } from "../LenisProvider";
 import Link from "next/link";
+import Language from "../Language";
 import { trackNavigationClick, trackSocialClick } from "@/app/utils/Helpers";
 
 type HeaderProps = {
@@ -32,14 +33,18 @@ type HeaderProps = {
 };
 
 const Header = ({ data, locale }: HeaderProps): JSX.Element => {
+  console.log("HEADER DATA MENU:", JSON.stringify(data?.menu, null, 2));
+  console.log("HEADER DATA LANGUAGES:", JSON.stringify(data?.languages, null, 2));
   const router = usePathname();
+  console.log("LANGUAGE COMPONENT DATA:", data);
+  console.log("LANGUAGE COMPONENT ROUTER:", router);
   const lenis = useLenis();
   const [activeItem, setActiveItem] = useState<string | null>(null);
 
   const selectedObj = data?.languages?.find((val) => `/${val.code}` == router);
   const langArr = data?.languages?.filter((val) => `/${val.code}` !== router);
   const [selectedLanguage, setSelectedLanguage] = useState(
-    selectedObj || data?.languages[0]
+    selectedObj || data?.languages?.[0]
   );
 
   const handleChange = (selectedOption: any) => {
@@ -268,25 +273,7 @@ const Header = ({ data, locale }: HeaderProps): JSX.Element => {
             }
             target={data?.cta?.customUrlEnable ? "_blank" : "_self"}
           />
-          <button
-            onClick={() => {
-              const targetLang =
-                langArr?.length > 1
-                  ? langArr.slice(1)[0]?.code
-                  : langArr?.[0]?.code;
-
-              if (targetLang) {
-                window.location.href = `/${targetLang}`;
-              }
-            }}
-            className="lang"
-          >
-            <p className="lang-text body4">
-              {langArr?.length > 1
-                ? langArr.slice(1)[0]?.title
-                : langArr?.[0]?.title || ""}
-            </p>
-          </button>
+          <Language data={data?.languages || []} />
         </div>
 
         {/* Hamburger */}
@@ -342,25 +329,7 @@ const Header = ({ data, locale }: HeaderProps): JSX.Element => {
                 href={data.cta.href}
                 target={data.cta.customUrlEnable ? "_blank" : "_self"}
               />
-              <button
-                onClick={() => {
-                  const targetLang =
-                    langArr?.length > 1
-                      ? langArr.slice(1)[0]?.code
-                      : langArr?.[0]?.code;
-
-                  if (targetLang) {
-                    window.location.href = `/${targetLang}`;
-                  }
-                }}
-                className="lang"
-              >
-                <p className="lang-text body4">
-                  {langArr?.length > 1
-                    ? langArr.slice(1)[0]?.title
-                    : langArr?.[0]?.title || ""}
-                </p>
-              </button>
+              <Language data={data?.languages || []} />
             </div>
           </div>
         </div>

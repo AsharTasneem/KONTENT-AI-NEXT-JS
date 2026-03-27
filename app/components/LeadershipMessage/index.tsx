@@ -95,7 +95,7 @@ const LeadershipMessage = ({ data }: LeadershipCardProps) => {
               )}
               <LineUpAnim >
                 <span className="body1 leadership-card-message">
-                  <PortableText value={data?.message} />
+                  {typeof data?.message === 'string' ? <span dangerouslySetInnerHTML={{ __html: data?.message.replace(/<\/?p>/g, '').replace(/<br\s*\/?>/gi, ' ') }} /> : <PortableText value={data?.message} />}
                 </span>
               </LineUpAnim>
             </div>

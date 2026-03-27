@@ -96,7 +96,15 @@ const CgsInNumbers = ({
             speed={700}
             loop={true}
             onSlideChange={handleSlideChange}
-            onInit={(swiper) => handleSlideChange(swiper)}
+            onInit={(swiper) => {
+              handleSlideChange(swiper);
+              // Refresh GSAP ScrollTrigger after Swiper mounts slides so FadeAnim triggers
+              setTimeout(() => {
+                import('gsap/dist/ScrollTrigger').then(({ default: ScrollTrigger }) => {
+                  ScrollTrigger.refresh(true);
+                });
+              }, 100);
+            }}
             allowTouchMove={true}
             breakpoints={{
               601: {

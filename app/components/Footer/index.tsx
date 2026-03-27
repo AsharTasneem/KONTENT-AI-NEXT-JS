@@ -92,13 +92,21 @@ const Footer = ({ data }: any) => {
           <div className="footer_inner">
             <div className="heading-sec">
               <div className="heading1 title">
-                <PortableText value={data?.title} components={components} />
+                {typeof data?.title === "string" ? (
+                  <div dangerouslySetInnerHTML={{ __html: data?.title }} />
+                ) : (
+                  <PortableText value={data?.title} components={components} />
+                )}
               </div>
               <div className="heading4 description">
-                <PortableText value={data?.description} components={components} />
+                {typeof data?.description === "string" ? (
+                  <div dangerouslySetInnerHTML={{ __html: data?.description }} />
+                ) : (
+                  <PortableText value={data?.description} components={components} />
+                )}
               </div>
             </div>
-            <div className="bottom-links">
+            {/* <div className="bottom-links">
               {data &&
                 data?.items &&
                 data?.items?.length > 0 &&
@@ -155,7 +163,7 @@ const Footer = ({ data }: any) => {
                   </ul>
                 </div>
               )}
-            </div>
+            </div> */}
           </div>
           <div className="footer_bottomWrap">
             {data && data?.logo && (
@@ -168,10 +176,16 @@ const Footer = ({ data }: any) => {
             {data?.copyRightText && (
               <div className="bottomText">
                 <span className="body4 copyright_text">
-                  <PortableText
-                    value={data?.copyRightText }
-                    components={components}
-                  />
+                  {typeof data?.copyRightText === "string" ? (
+                    <span
+                      dangerouslySetInnerHTML={{ __html: data?.copyRightText }}
+                    />
+                  ) : (
+                    <PortableText
+                      value={data?.copyRightText}
+                      components={components}
+                    />
+                  )}
                 </span>
               </div>
             )}
