@@ -13,9 +13,11 @@
     "coverage": "vitest run --coverage"
   },
   "dependencies": {
+    "@kontent-ai/delivery-sdk": "^16.4.1",
     "@studio-freight/lenis": "^1.0.42",
     "@vercel/speed-insights": "^1.0.12",
     "cookies-next": "^6.1.0",
+    "date-fns": "^4.1.0",
     "gsap": "^3.12.5",
     "mux-embed": "^5.13.0",
     "next": "^15.5.0",

@@ -13,7 +13,14 @@ const SvgImage: React.FC<SvgImageProps> = ({ url, className = '' }) => {
       {url?.endsWith(".svg") ? (
         <ReactSVG src={url} className={className} />
       ) : (
-        <Image src={url} alt="image" />
+        <Image
+          src={url}
+          alt="image"
+          fill
+          className={className}
+          unoptimized
+          style={{ objectFit: "contain" }}
+        />
       )}
     </>
   );

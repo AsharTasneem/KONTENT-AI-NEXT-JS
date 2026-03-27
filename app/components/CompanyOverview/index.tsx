@@ -198,7 +198,7 @@ export default function CompanyOverview({ data }: any) {
               <div className="descriptionWrap">
                 <span className="body2 description">
                   <LineUpAnim >
-                    <PortableText value={data?.description} />
+                    {typeof data?.description === 'string' ? <span dangerouslySetInnerHTML={{ __html: data?.description }} /> : <PortableText value={data?.description} />}
                   </LineUpAnim>
                 </span>
               </div>
@@ -218,7 +218,7 @@ export default function CompanyOverview({ data }: any) {
                 <div className="mobDescriptionWrap">
                   <span className="body2 description">
                     <LineUpAnim >
-                      <PortableText value={data?.description} />
+                      {typeof data?.description === 'string' ? <span dangerouslySetInnerHTML={{ __html: data?.description }} /> : <PortableText value={data?.description} />}
                     </LineUpAnim>
                   </span>
                 </div>

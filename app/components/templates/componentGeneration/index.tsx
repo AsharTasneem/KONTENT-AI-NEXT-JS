@@ -32,9 +32,13 @@ export default function ComponentGeneration({
   isDisclaimerEnabled?: boolean;
 }) {
 
+  console.log("COMPLETE API RESPONSE:", JSON.stringify(data, null, 2));
+
   useEffect(() => {
     trackPageView(pageTitle, window.location.href, 'Home Page', locale);
   }, [])
+
+  console.log("data");
 
   useEffect(() => {
     if (!isDisclaimerEnabled) {
@@ -49,12 +53,18 @@ export default function ComponentGeneration({
         return <Header data={data} locale={locale || 'en'} key={data?._type} />
       case "bannerSection":
         return <Banner data={data} key={data?._type} />;
+      case "banner":
+        return <Banner data={data} key={data?._type} />;
       case "companyOverviewSection":
         return <CompanyOverview data={data} key={data?._type} />;
+      case "companyoverview":
+        return <CompanyOverview data={data} key={data?._type} />;
+      case "leadershipmessage":
       case "leadershipMessageSection":
         return <LeadershipMessage data={data} key={data?._type} />;
+      case "publicoffering":
       case "aboutTheIpo":
-        return <PublicOffering data={data} key={data?._type} />;
+        return <CgsInNumbers data={data} key={data?._type} />;
       case "timelineSection":
         return <TransactionTimeline data={data} key={data?._type} />;
       case "subscribeSection":

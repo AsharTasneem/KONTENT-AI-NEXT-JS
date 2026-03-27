@@ -1,7 +1,7 @@
 /** @type {import('next').NextConfig} */
 module.exports = {
   images: {
-    domains: ['stream.mux.com'],
+    domains: ['stream.mux.com', 'assets-us-01.kc-usercontent.com'],
   },
   async headers() {
     const contentSecurityPolicy = `upgrade-insecure-requests;
